@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEKNO | متجر الأجهزة الفاخرة</title>
+    <style>
+        :root {
+            --black-matte: #0a0a0a;
+            --gray-slate: #1a1a1a;
+            --gold: #d4af37;
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: var(--black-matte);
+            color: var(--white);
+        }
+
+        /* الهيدر */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 10%;
+            background: rgba(0,0,0,0.95);
+            border-bottom: 2px solid var(--gold);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-gt {
+            color: var(--black-matte);
+            background: var(--gold);
+            padding: 5px 12px;
+            font-weight: 900;
+            font-size: 1.5rem;
+            border-radius: 2px;
+        }
+
+        .brand-tekno {
+            font-size: 1.8rem;
+            letter-spacing: 5px;
+            font-weight: bold;
+            color: var(--white);
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin-right: 20px;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--gold); }
+
+        /* الواجهة الرئيسية */
+        .hero {
+            text-align: center;
+            padding: 100px 10%;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)), 
+                        url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+        }
+
+        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; }
+        .hero p { color: var(--gold); font-size: 1.2rem; }
+
+        /* قسم المنتجات */
+        .container {
+            padding: 50px 10%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--gray-slate);
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            transition: 0.4s;
+        }
+
+        .card:hover {
+            border-color: var(--gold);
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 { color: var(--white); margin-bottom: 10px; }
+        .price { color: var(--gold); font-size: 1.5rem; font-weight: bold; display: block; margin-bottom: 20px; }
+
+        .btn-buy {
+            background: transparent;
+            color: var(--white);
+            border: 1px solid var(--gold);
+            padding: 10px 30px;
+            cursor: pointer;
+            transition: 0.3s;
+            width: 100%;
+        }
+
+        .btn-buy:hover {
+            background: var(--gold);
+            color: var(--black-matte);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-section">
+            <div class="logo-gt">GT</div>
+            <div class="brand-tekno">TEKNO</div>
+        </div>
+        <nav>
+            <a href="#">الاجهزة</a>
+            <a href="#">العروض</a>
+            <a href="#">حسابي</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>TEKNO PREMIUM</h1>
+        <p>التكنولوجيا بأبهى صورها الواقعية</p>
+    </section>
+
+    <div class="container">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1616348436168-de43ad0db179?auto=format&fit=crop&q=80&w=500" alt="iPhone">
+            <h3>iPhone 15 Pro - لون طبيعي</h3>
+            <span class="price">4,500 ريال</span>
+            <button class="btn-buy">شراء الآن</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517336712468-077648f605f4?auto=format&fit=crop&q=80&w=500" alt="Laptop">
+            <h3>Laptop GT Edition</h3>
+            <span class="price">7,200 ريال</span>
+            <button class="btn-buy">شراء الآن</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&q=80&w=500" alt="LG Display">
+            <h3>شاشة LG OLED 4K</h3>
+            <span class="price">3,100 ريال</span>
+            <button class="btn-buy">شراء الآن</button>
+        </div>
+    </div>
+
+</body>
+</html>
